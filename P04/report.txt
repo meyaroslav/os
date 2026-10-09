@@ -1,0 +1,18 @@
+yaroslav@MacBook-Air P04 % g++ processmaker.cpp -o processmaker
+yaroslav@MacBook-Air P04 % ./processmaker
+memId = 65536
+starting child process...
+Parent: This is main process. Child id = 92167
+Parent: awaiting for child.
+This is child process. Hello world.
+Child: Starting long calculation in child process (5 sec remain):
+.....
+Child: Long calculation is finished.
+ 92167 proc: individual memory: this is individual memory changed in child process
+ 92167 proc: shared memory:     this is shared memory value set in child process
+ 92167 proc: Process is finished.
+Parent: execution is continued.
+ 92166 proc: individual memory: initial string content (only main process can change it)
+ 92166 proc: shared memory:     this is shared memory value set in child process
+ 92166 proc: Process is finished.
+yaroslav@MacBook-Air P04 % 
